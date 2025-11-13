@@ -1,0 +1,55 @@
+# --- Go build artifacts ---
+/bin/
+/build/
+/dist/
+/out/
+/tmp/
+/data/
+
+# compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go module dependencies cache
+/go/pkg/
+/go/bin/
+/vendor/
+
+# --- Editor / IDE files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.log
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+*.pid
+*.tar
+docker-compose.override.yml
+
+# --- Environment / secrets ---
+.env
+.env.local
+.env.*
+!example.env
+*.key
+*.crt
+*.pem
+
+# --- Application data ---
+data/
+data/*.json
+conversation_store.json
+
+# --- Misc ---
+coverage.out
