@@ -13,3 +13,6 @@
 ## Что исправлял руками:
 1. Повысил версии библиотеки
 2. Поменял версию образа Go в Dockerfile
+
+## Исходный репозиторий:
+https://github.com/python-telegram-bot/python-telegram-bot/blob/master/examples/persistentconversationbot.py
